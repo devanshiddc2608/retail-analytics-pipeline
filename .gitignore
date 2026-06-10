@@ -1,0 +1,4 @@
+.env
+data/superstore.csv
+__pycache__/
+*.pyc
