@@ -160,5 +160,4 @@ Power BI Desktop and click Refresh.
 ## Author
 
 **Devanshi** | MBA — IT | SICSR Pune  
-[LinkedIn](https://www.linkedin.com/in/devanshi-chauhan-879031230/) | 
-[Portfolio](https://devanshiddc2608.github.io)
+[LinkedIn](https://www.linkedin.com/in/devanshi-chauhan-879031230/)
